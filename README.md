@@ -130,7 +130,7 @@ held-out day the agents never saw.
 | `regen_fig4.py` | Produces the dispatch figure from `sim_results.json` |
 | `sim_results.json` | Raw logged output: hourly SoC, grid cost, throughput per controller |
 
-## Team
+## Team Power for new gen KMITL
 
 Delta Cup 2026 — Track: Energy
 Department of Electrical Engineering
